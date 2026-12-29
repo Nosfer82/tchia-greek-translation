@@ -13,11 +13,17 @@
 
 | Οθόνη φόρτωσης | Φωτιά |
 |---|---|
-| <img src="screenshots/02_loading_screen.jpg" alt="Οθόνη φόρτωσης με τον φακό" width="100%"> | <img src="screenshots/03_campfire.jpg" alt="Επιλογές στη φωτιά" width="100%"> |
+| <img src="screenshots/02_loading_screen.jpg" alt="Οθόνη φόρτωσης" width="100%"> | <img src="screenshots/03_campfire.jpg" alt="Επιλογές στη φωτιά" width="100%"> |
 
-<img src="screenshots/04_outfits.jpg" alt="Αλλαγή ρούχων" width="100%">
+<img src="screenshots/05_map.jpg" alt="Χάρτης και στόχοι" width="100%">
 
-*Κάποια κείμενα στις εικόνες έχουν διορθωθεί από τότε.*
+| Ρούχα | Ημερολόγιο |
+|---|---|
+| <img src="screenshots/04_outfits.jpg" alt="Αλλαγή ρούχων" width="100%"> | <img src="screenshots/06_journal.jpg" alt="Ημερολόγιο" width="100%"> |
+
+| Ρυθμίσεις | Κεφάλαια |
+|---|---|
+| <img src="screenshots/07_settings.jpg" alt="Ρυθμίσεις" width="100%"> | <img src="screenshots/08_chapters.jpg" alt="Επιλογή κεφαλαίου" width="100%"> |
 
 ## 📦 Τι περιέχει
 
@@ -71,7 +77,7 @@ An unofficial, free **Greek translation** for **Tchia** (PC, Steam). It adds **G
 > [!WARNING]
 > **Beta.** The translation was made with AI and went through a second proofreading pass, but it has not been checked through the whole game. Please [report mistakes](#-reporting-issues).
 
-**Screenshots:** see [the gallery above](#-στιγμιότυπα). Some texts in them have been corrected since.
+**Screenshots:** see [the gallery above](#-στιγμιότυπα).
 
 **Tested on:** Steam, build **14236148**.
 
